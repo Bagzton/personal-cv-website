@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+
+<body>
+    <header>
+        <!-- Site Navigation -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+        <section>
+            <h1>Contact Details</h1>
+            <p>I am eager to hear from you. Please drop your messages or enquiries below</p>
+            <form action="#" method="post">
+                <p>
+                    <label for="firstName">First Name:</label>
+                    <input id="firstName" type="text" name="firstName" autocomplete="off" placeholder="Your First Name"
+                        required maxlength="25">
+                </p>
+                <p>
+                    <label for="lastName">Last Name:</label>
+                    <input id="lastName" type="text" name="lastName" autocomplete="off" placeholder="Your Last Name"
+                        required maxlength="25">
+                </p>
+                <p>
+                    <label for="phone">Phone Number:</label>
+                    <input id="phone" type="tel" name="phone" autocomplete="off" placeholder="080xxxxxxxx" required
+                        maxlength="25">
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input id="email" type="email" name="email" autocomplete="off" placeholder="example@email.com"
+                        maxlength="25" required>
+                </p>
+                <p>
+                    <label for="message">Your Message:</label>
+                    <textarea id="message" name="message" placeholder="Your message here..." cols="30" rows="5"
+                        required></textarea>
+                </p>
+                <p>
+                    How would you like to be contacted?
+                    <label>
+                        <input type="radio" name="contactMethod" value="email"> Email
+                    </label>
+                    <label>
+                        <input type="radio" name="contactMethod" value="phone"> Phone
+                    </label>
+                </p>
+                <p>
+                    <button type="submit">Submit</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <!-- Footer Nav -->
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        &copy; 2026 Alagbu Okechuwku || All Rights Reserved
+    </footer>
+</body>
+
+</html>
